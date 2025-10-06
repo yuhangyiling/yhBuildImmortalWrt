@@ -48,3 +48,7 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-taskplan luci-i18n-taskplan-zh-cn"
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES easytier luci-app-easytier"
 # 统一文件共享
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES webdav2 luci-app-unishare"
+# ========== 添加阿里云DDNS支持 ==========
+echo "CONFIG_PACKAGE_ddns-scripts=y" >> ${CONFIG_FILE_PATH}
+echo "CONFIG_PACKAGE_ddns-scripts-aliyun=y" >> ${CONFIG_FILE_PATH}
+echo "CONFIG_PACKAGE_luci-app-ddns=y" >> ${CONFIG_FILE_PATH} # 可选，用于Web界面
